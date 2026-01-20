@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marzena Frontend Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Forum&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4d0011',
+                        bg: '#ffe4e6',
+                        'card-bio': '#BD7880',
+                        accent: '#c25e70',
+                    },
+                    fontFamily: {
+                        serif: ['Forum', 'serif'],
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+
+<body class="font-serif bg-bg text-primary">
+    <nav class="flex flex-col md:flex-row justify-between items-center px-6 py-6 md:px-[82px] bg-white gap-4 md:gap-0">
+        <h1 class="text-[32px] font-normal text-primary">Marzena Słomiany</h1>
+        <ul class="flex flex-wrap justify-center gap-4 md:gap-8 list-none">
+            <li><a href="#" class="no-underline uppercase text-sm text-primary tracking-[1px]">Home</a></li>
+            <li><a href="#" class="no-underline uppercase text-sm text-primary tracking-[1px]">About me</a></li>
+            <li><a href="#" class="no-underline uppercase text-sm text-primary tracking-[1px]">Projects</a></li>
+            <li><a href="#" class="no-underline uppercase text-sm text-primary tracking-[1px]">Contact</a></li>
+        </ul>
+    </nav>
+    <header
+        class="px-6 py-10 md:px-[120px] md:py-20 flex flex-col-reverse md:flex-row justify-between items-center gap-10 md:gap-[60px]">
+        <div class="w-full md:max-w-[50%] text-center md:text-left">
+            <h2 class="text-4xl md:text-[60px] font-normal leading-[1.1] mb-4">Hi, I'm <span
+                    class="font-normal">Marzena</span></h2>
+            <h3 class="text-2xl md:text-[32px] font-normal mb-6 opacity-90">Front-end Developer</h3>
+            <p class="text-lg leading-relaxed mb-10">I craft beautiful, responsive, and user-friendly web experiences.
+                With a passion for clean code and
+                elegant design, I transform ideas into functional digital solutions that make a difference.</p>
+            <div class="flex flex-col sm:flex-row gap-4 md:gap-6 justify-center md:justify-start">
+                <button
+                    class="px-8 py-1.5 text-lg bg-transparent border border-primary text-primary cursor-pointer shadow-[4px_4px_0px_rgba(77,0,17,0.2)] transition-all duration-200 hover:-translate-x-[2px] hover:-translate-y-[2px] hover:shadow-[6px_6px_0px_rgba(77,0,17,0.3)]">get
+                    in touch</button>
+                <button
+                    class="px-8 py-1.5 text-lg bg-transparent border border-primary text-primary cursor-pointer shadow-[4px_4px_0px_rgba(77,0,17,0.2)] transition-all duration-200 hover:-translate-x-[2px] hover:-translate-y-[2px] hover:shadow-[6px_6px_0px_rgba(77,0,17,0.3)]">projects</button>
+            </div>
+        </div>
+        <img src="./assets/images/avatar.png" class="w-[306px] h-[330px] block max-w-full" />
+    </header>
+
+    <section id="about" class="px-6 py-10 md:px-[120px] md:py-20 bg-white">
+        <h2 class="text-3xl md:text-[40px] font-normal text-center mb-10 md:mb-[60px]">About me</h2>
+        <div class="flex flex-col md:flex-row gap-10 md:gap-[100px]">
+            <div class="flex-1 flex flex-col gap-11">
+                <p class="text-base leading-[1.8] text-[#102B1F]">I'm a passionate front-end developer who loves
+                    bringing creative designs to life through code. With a
+                    strong foundation in modern web technologies, I specialize in creating responsive, accessible, and
+                    performant web applications.</p>
+                <p class="text-base leading-[1.8] text-[#102B1F]">My journey in web development started with a curiosity
+                    about how websites work, and it has evolved
+                    into a career where I continuously learn and adapt to new technologies. I believe in writing clean,
+                    maintainable code and creating experiences that users love.</p>
+                <a href="#" class="text-center text-xl text-primary font-normal">View my GitHub Profile</a>
+            </div>
+            <div class="flex-1 flex flex-col gap-6">
+                <div
+                    class="bg-card-bio p-[12px_22px] shadow-[4px_4px_0px_rgba(77,0,17,0.2)] border border-[rgba(77,0,17,0.1)]">
+                    <h3 class="text-lg font-normal mb-1.5 text-primary">Clean Code Advocate</h3>
+                    <p class="text-black overflow-wrap-break-word">I write maintainable, scalable code following
+                        industry best practices and modern standards.</p>
+                </div>
+                <div
+                    class="bg-card-bio p-[12px_22px] shadow-[4px_4px_0px_rgba(77,0,17,0.2)] border border-[rgba(77,0,17,0.1)]">
+                    <h3 class="text-lg font-normal mb-1.5 text-primary">Design-Minded Developer</h3>
+                    <p class="text-black overflow-wrap-break-word">I bridge the gap between design and development,
+                        ensuring pixel-perfect implementations.</p>
+                </div>
+                <div
+                    class="bg-card-bio p-[12px_22px] shadow-[4px_4px_0px_rgba(77,0,17,0.2)] border border-[rgba(77,0,17,0.1)]">
+                    <h3 class="text-lg font-normal mb-1.5 text-primary">Continuous Learner</h3>
+                    <p class="text-black overflow-wrap-break-word">I stay updated with the latest web technologies and
+                        best practices in the industry.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="px-6 py-10 md:px-[120px] md:py-20 bg-bg">
+        <h2 class="text-3xl md:text-[40px] font-normal text-center mb-10 md:mb-[60px] text-primary">Projects</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-[60px]">
+            <div class="bg-white flex flex-col">
+                <div class="flex justify-center items-center">
+                    <img src="./assets/images/app-1.png" alt="E-commerce Platform"
+                        class="h-[213px] w-[326px] block max-w-full">
+                </div>
+                <div class="bg-card-bio p-6 flex-1 flex items-center">
+                    <p class="text-base leading-[1.6] text-center text-[#102B1F]">A modern e-commerce platform built
+                        with React and TypeScript, featuring responsive design,
+                        shopping cart functionality, and seamless checkout experience.</p>
+                </div>
+                <div class="flex justify-between px-6 py-4">
+                    <span>React</span>
+                    <span>TypeScript</span>
+                    <span>CSS</span>
+                </div>
+            </div>
+            <div class="bg-white flex flex-col">
+                <div class="flex justify-center items-center">
+                    <img src="./assets/images/app-2.png" alt="Task Manager App"
+                        class="h-[213px] w-[326px] block max-w-full">
+                </div>
+                <div class="bg-card-bio p-6 flex-1 flex items-center">
+                    <p class="text-base leading-[1.6] text-center text-[#102B1F]">A productivity app for managing tasks
+                        and projects with drag-and-drop functionality, priority
+                        levels, and deadline tracking.</p>
+                </div>
+                <div class="flex justify-between px-6 py-4">
+                    <span>React</span>
+                    <span>TypeScript</span>
+                    <span>UI/UX</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="px-6 py-10 md:px-[120px] md:py-20 bg-white">
+        <h2 class="text-3xl md:text-[40px] font-normal text-center mb-10 md:mb-[60px] text-primary">Get in touch</h2>
+        <div class="flex flex-col md:flex-row gap-10 md:gap-20">
+            <div class="flex-1">
+                <h3 class="text-2xl font-normal mb-4 text-primary">Let's work together</h3>
+                <p class="text-base leading-[1.6] mb-10 max-w-[400px]">I'm always open to discussing new projects,
+                    creative ideas, or opportunities to be part of your
+                    vision. Feel free to reach out!</p>
+
+                <div class="flex flex-col gap-8">
+                    <div class="flex items-start gap-4">
+                        <img src="./assets/icons/mail.svg" alt="Email" class="w-10 h-10 block max-w-full">
+                        <div class="flex flex-col">
+                            <span class="text-sm text-[#102B1F]">Email</span>
+                            <a href="mailto:marzena.slomiany@example.com"
+                                class="text-base text-primary no-underline m-0">marzena.slomiany@example.com</a>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <img src="./assets/icons/phone.svg" alt="Phone" class="w-10 h-10 block max-w-full">
+                        <div class="flex flex-col">
+                            <span class="text-sm text-[#102B1F]">Phone</span>
+                            <a href="tel:123-456-789" class="text-base text-primary no-underline m-0">123 - 456 -
+                                789</a>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <img src="./assets/icons/location.svg" alt="Location" class="w-10 h-10 block max-w-full">
+                        <div class="flex flex-col">
+                            <span class="text-sm text-[#102B1F]">Location</span>
+                            <p class="text-base text-primary no-underline m-0">Poland</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <form class="flex-1 bg-[#FFD9D9] p-10 flex flex-col gap-4">
+                <label for="name" class="text-base text-primary">Name</label>
+                <input type="text" id="name" name="name"
+                    class="w-full p-3 bg-[#ebbcbe] border-none text-base text-primary font-inherit">
+
+                <label for="email" class="text-base text-primary">Email</label>
+                <input type="email" id="email" name="email"
+                    class="w-full p-3 bg-[#ebbcbe] border-none text-base text-primary font-inherit">
+
+                <label for="message" class="text-base text-primary">Message</label>
+                <textarea id="message" name="message" rows="5"
+                    class="w-full p-3 bg-[#ebbcbe] border-none text-base text-primary font-inherit resize-y h-[238px]"></textarea>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-primary text-white px-6 py-8 md:px-[82px] md:py-[29px]">
+        <div
+            class="flex flex-col md:flex-row gap-8 md:gap-0 justify-between items-center mb-10 border-b border-[#FFD9D9] pb-10">
+            <div class="footer-brand">
+                <h3 class="text-[32px] font-normal mb-1">Marzena Słomiany</h3>
+                <p class="text-xl">Front-End Developer</p>
+            </div>
+            <div class="flex gap-6 items-center">
+                <a href="#" class="block transition-transform duration-200 hover:scale-110"><img
+                        src="./assets/icons/github.svg" alt="GitHub"
+                        class="w-12 h-12 invert brightness-0 block max-w-full"></a>
+                <a href="#" class="block transition-transform duration-200 hover:scale-110"><img
+                        src="./assets/icons/linkedin.svg" alt="LinkedIn"
+                        class="w-12 h-12 invert brightness-0 block max-w-full"></a>
+                <a href="mailto:marzena.slomiany@example.com"
+                    class="block transition-transform duration-200 hover:scale-110"><img src="./assets/icons/mail.svg"
+                        alt="Email" class="w-12 h-12 invert brightness-0 block max-w-full"></a>
+            </div>
+        </div>
+        <div class="text-center text-xl">
+            <p>made with passion by Marzena Słomiany © 2025</p>
+        </div>
+    </footer>
+</body>
+
+</html>
